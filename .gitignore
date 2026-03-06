@@ -1,0 +1,9 @@
+logs/
+media/
+canvas/
+completions/
+*.bak*
+*.tmp
+devices/*.tmp
+node.json
+.DS_Store
